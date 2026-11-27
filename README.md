@@ -22,3 +22,8 @@ Sala: Laboratório de Informática
 | 21/10/26 - Aula remota | Prática 02: Acessando, Visualizando e Analisando Imagens Orbitais - QGIS                          | [Acessar](https://canva.link/71wsbub06vdbhl7)    |
 | 21/10/26 - Aula remota | Prática 03: Base de Dados: produtos e imagens de satélites                           | [Acessar](https://canva.link/bws1600yrozncth)    |
 | 21/10/26 - Reposição Prática 01 | Pesquisar: Software QGIS (desenvolvimento, histórico e evolução) e plugins essenciais para trabalhar com dados de sensoriamento remoto no QGIS                          | **Entrega da pesquisa escrita: 28/11/2026** |
+| 28/11/26 | Aplicações: Estudos de Bacias Hidrográfica | [Acessar](https://canva.link/zu4jurh6yahmsyo)    |
+| 28/11/26 | Aplicações: Estudos de Bacias Hidrográfica | [Dados](https://drive.google.com/drive/folders/1lLlDguyOf0GpBqVrl5io9cRhDfbyDofN?usp=drive_link)    |
+| 28/11/26 | Satélites Orbitais: Landsat, Sentinel, CBERS, MODIS, PlanetScope e câmeras de Drones; Aquisição de Imagens de Satélite: acesso e download de produtos orbitais e suborbitais abertos (INPE, USGS Earth Explorer, Copernicus Data Space e Open Aerial Map) | [Acessar](https://drive.google.com/drive/folders/1fugpH_SHI5bAB6bsunsSragZGN78HzYF?usp=sharing)    |
+| 29/11/26 | Prática: Plataforma Google Earth Engine; Python e Google Colab | [Acessar]()    |
+| 15/12/26 | Estudo Dirigido 02 - Fechamento 2ª Nota                                                                                         | [Acessar](#)    |
