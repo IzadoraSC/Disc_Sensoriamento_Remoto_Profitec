@@ -26,4 +26,4 @@ Sala: Laboratório de Informática
 | 28/11/26 | Aplicações: Estudos de Bacias Hidrográfica | [Dados](https://drive.google.com/drive/folders/1lLlDguyOf0GpBqVrl5io9cRhDfbyDofN?usp=drive_link)    |
 | 28/11/26 | Satélites Orbitais: Landsat, Sentinel, CBERS, MODIS, PlanetScope e câmeras de Drones; Aquisição de Imagens de Satélite: acesso e download de produtos orbitais e suborbitais abertos (INPE, USGS Earth Explorer, Copernicus Data Space e Open Aerial Map) | [Acessar](https://drive.google.com/drive/folders/1fugpH_SHI5bAB6bsunsSragZGN78HzYF?usp=sharing)    |
 | 29/11/26 | Prática: Plataforma Google Earth Engine; Python e Google Colab | [Acessar]()    |
-| 15/12/26 | Estudo Dirigido 02 - Fechamento 2ª Nota                                                                                         | [Acessar](#)    |
+| 15/12/26 | Estudo Dirigido 02 - Fechamento 2ª Nota -  **Data da Entrega até: 15/12/2026**                                                                                         | [Acessar](#)    |
